@@ -1,42 +1,36 @@
-# Joe — Creative Studio OS
+# JOE — Creative Studio OS
 
-A lightweight, single-page creative operations workspace for freelancers and small creative studios.
+A browser-based creative workspace for freelance video editors, content creators, and small studios.
 
-## Open Joe
+## Launch JOE
 
-**[Launch Joe — public web preview](https://rawcdn.githack.com/asimkhanjogianibaloch-boop/joe-studio-os/f5fdb7858f5b43ab9e010b23657368e64f8e2d18/index.html)**
+**[Open the live app](https://joe-studio-os.vercel.app/)**
 
-The preview is delivered through raw.githack's CDN from this exact Git commit. The service may show a confirmation screen before opening HTML and is an independent third-party host.
+## What you can do
 
-## Features
-
-- Command Center dashboard
-- Client CRM and project tracking
-- Timed storyboard builder with voiceover word count, estimated WPM, and CSV export
-- Structured AI video prompt laboratory
-- Task workflow and deadlines
-- Income, expenses, and unpaid balance tracking
-- Asset reference and usage-rights catalogue
-- Final delivery quality-control checklist
-- Creative playbook and JSON backup/restore
+- Organize creative projects and client details
+- Build timed storyboards and export them as CSV
+- Draft structured prompts for AI video tools
+- Track tasks, deadlines, and production workflow
+- Record income, expenses, and outstanding payments
+- Catalogue creative assets and usage-rights notes
+- Run a final quality-control checklist
+- Export and restore a JSON backup
 
 ## Run locally
 
-Open `index.html` in a modern browser. No build step or package installation is needed.
+Open `index.html` in a modern browser. No build step or package installation is required.
 
-## Data, privacy, and limitations
+## Important: how your data is stored
 
-- Each visitor's records are stored in that visitor's own browser using `localStorage`.
-- This is a local-first tool: it does **not** send records to a shared server or synchronize between devices.
-- Avoid storing sensitive personal, financial, or client-confidential information on shared/public computers.
-- Export JSON backups regularly. Clearing browser data can remove saved records.
-- The prompt laboratory drafts prompts; it does not call an AI video generator.
-- It does not connect to Premiere Pro, email, payment processors, or external client accounts.
+JOE is currently a **local-first browser app**. Your records are stored in your own browser using localStorage. They are not uploaded to a shared account or synchronized across devices. Export JSON backups regularly, and avoid storing sensitive client or financial information on shared computers.
 
-## Public hosting
+The prompt laboratory drafts prompts; it does not itself generate videos or connect to external AI services. JOE does not currently include user accounts, cloud sync, payment processing, or paid subscriptions.
 
-The repository is public. GitHub Pages deployment is not enabled yet because the GitHub integration currently receives a permissions error when trying to create the Pages site. The public preview link above is an interim static-hosting route.
+## Feedback and support
+
+Try the app and report bugs or feature requests through the GitHub repository's Issues section.
 
 ## License
 
-Released under the MIT License. See `LICENSE`.
+MIT License. See [LICENSE](LICENSE).
