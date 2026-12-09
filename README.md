@@ -2,6 +2,12 @@
 
 A lightweight, single-page creative operations workspace for freelancers and small creative studios.
 
+## Open Joe
+
+**[Launch Joe — public web preview](https://raw.githack.com/asimkhanjogianibaloch-boop/joe-studio-os/main/index.html)**
+
+The preview is served from the public GitHub repository through raw.githack. The service may show a confirmation screen before opening HTML and is an independent third-party host.
+
 ## Features
 
 - Command Center dashboard
@@ -29,7 +35,7 @@ Open `index.html` in a modern browser. No build step or package installation is 
 
 ## Public hosting
 
-This project can be hosted as a static site on GitHub Pages or another static host. The repository's Pages setting must be enabled by its owner.
+The repository is public. GitHub Pages deployment is not enabled yet because the GitHub integration currently receives a permissions error when trying to create the Pages site. The public preview link above is an interim static-hosting route.
 
 ## License
 
