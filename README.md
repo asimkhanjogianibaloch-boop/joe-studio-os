@@ -1,0 +1,36 @@
+# Joe — Creative Studio OS
+
+A lightweight, single-page creative operations workspace for freelancers and small creative studios.
+
+## Features
+
+- Command Center dashboard
+- Client CRM and project tracking
+- Timed storyboard builder with voiceover word count, estimated WPM, and CSV export
+- Structured AI video prompt laboratory
+- Task workflow and deadlines
+- Income, expenses, and unpaid balance tracking
+- Asset reference and usage-rights catalogue
+- Final delivery quality-control checklist
+- Creative playbook and JSON backup/restore
+
+## Run locally
+
+Open `index.html` in a modern browser. No build step or package installation is needed.
+
+## Data, privacy, and limitations
+
+- Each visitor's records are stored in that visitor's own browser using `localStorage`.
+- This is a local-first tool: it does **not** send records to a shared server or synchronize between devices.
+- Avoid storing sensitive personal, financial, or client-confidential information on shared/public computers.
+- Export JSON backups regularly. Clearing browser data can remove saved records.
+- The prompt laboratory drafts prompts; it does not call an AI video generator.
+- It does not connect to Premiere Pro, email, payment processors, or external client accounts.
+
+## Public hosting
+
+This project can be hosted as a static site on GitHub Pages or another static host. The repository's Pages setting must be enabled by its owner.
+
+## License
+
+Released under the MIT License. See `LICENSE`.
