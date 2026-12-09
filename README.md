@@ -4,9 +4,9 @@ A lightweight, single-page creative operations workspace for freelancers and sma
 
 ## Open Joe
 
-**[Launch Joe — public web preview](https://raw.githack.com/asimkhanjogianibaloch-boop/joe-studio-os/main/index.html)**
+**[Launch Joe — public web preview](https://rawcdn.githack.com/asimkhanjogianibaloch-boop/joe-studio-os/f5fdb7858f5b43ab9e010b23657368e64f8e2d18/index.html)**
 
-The preview is served from the public GitHub repository through raw.githack. The service may show a confirmation screen before opening HTML and is an independent third-party host.
+The preview is delivered through raw.githack's CDN from this exact Git commit. The service may show a confirmation screen before opening HTML and is an independent third-party host.
 
 ## Features
 
